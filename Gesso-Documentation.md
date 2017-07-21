@@ -5,5 +5,5 @@ Welcome to the Gesso documentation wiki.
 
 [User stories](https://github.com/lisawilliams/gesso/wiki/Gesso-User-Stories)
 
-Wireframes
+[Wireframes ](https://github.com/lisawilliams/gesso/wiki/Wireframes)
 
